@@ -1,0 +1,19 @@
+{
+  "name": "Karanjeet Singh Uppal",
+  "handle": "zinx.py",
+  "headline": "Artificial Intelligence & Data Science Student | Competitive Programmer",
+  "location": "LNMIIT Jaipur, India",
+  "bio": "",
+  "status": "",
+  "avatar": "",
+  "usernames": { "instagram": "zinx.py", "github": "zinx-exe", "codeforces": "zinx-exe", "leetcode": "CKOh0jzZ1b" },
+  "links": { "linkedin": "https://www.linkedin.com/in/karanjeet-singh-b7180226b", "x": "https://x.com/KJ57464833", "pinterest": "https://www.pinterest.com/zinxchu/" },
+  "instagram": { "name": "Karanjeet Singh Uppal", "bio": "", "posts": null, "followers": null, "following": null, "as_of": "" },
+  "linkedin": {
+    "headline": "Artificial Intelligence & Data Science Student at LNMIIT",
+    "about": "",
+    "connections": null,
+    "education": [{ "school": "LNMIIT Jaipur", "detail": "Artificial Intelligence and Data Science" }],
+    "organizations": []
+  }
+}
