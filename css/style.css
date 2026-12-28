@@ -45,3 +45,7 @@ footer{text-align:center;color:var(--mut);padding:8px 16px 32px}
 @media(max-width:480px){section{padding:14px}.ig{flex-direction:column;align-items:flex-start;gap:12px}header{align-items:flex-start;gap:14px}header .av{width:64px;height:64px}.stats div{padding:0 14px}.lc{gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 #instagram{display:none}
+/* Black theme */
+:root{--bg:#000;--panel:#121212;--line:#2a2a2a;--text:#ededed;--mut:#999;--acc:#ff8c2a}.cal i:not([class]),.cal i[class=""]{background:#222}
+.chart line{stroke:#2a2a2a}
+#tip{color:#000;background:#ededed}
