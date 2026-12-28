@@ -12,8 +12,8 @@
   "linkedin": {
     "headline": "Artificial Intelligence & Data Science Student at LNMIIT",
     "about": "",
-    "connections": null,
-    "education": [{ "school": "LNMIIT Jaipur", "detail": "Artificial Intelligence and Data Science" }],
-    "organizations": []
+    "connections": 300,
+    "education": [{ "school": "LNMIIT Jaipur", "detail": "Artificial Intelligence and Data Science" },{ "school": "Delhi Public School, Sec 19, Faridabad", "detail": "High School" }],
+    "organizations": [{ "name": "Cipher", "role": "Member" },{ "name": "Sankalp", "role": "Member" }]
   }
 }
