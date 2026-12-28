@@ -44,3 +44,4 @@ footer{text-align:center;color:var(--mut);padding:8px 16px 32px}
 @media(max-width:800px){#leetcode,#linkedin{grid-column:1/-1}}
 @media(max-width:480px){section{padding:14px}.ig{flex-direction:column;align-items:flex-start;gap:12px}header{align-items:flex-start;gap:14px}header .av{width:64px;height:64px}.stats div{padding:0 14px}.lc{gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#instagram{display:none}
